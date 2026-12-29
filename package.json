@@ -1,0 +1,7 @@
+{
+  "name": "dc-concept",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs", "test": "node --test test/*.test.mjs", "deploy": "wrangler deploy" },
+  "devDependencies": { "wrangler": "^4" }
+}

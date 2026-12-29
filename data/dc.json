@@ -1,0 +1,1973 @@
+{
+ "asof": "2026-12-29",
+ "census": {
+  "pages_fetched": 471,
+  "statuses": {
+   "200": 391,
+   "404": 2,
+   "503": 78
+  },
+  "sections": {
+   "news": 194,
+   "services": 111,
+   "topics": 34,
+   "events": 18,
+   "neighborhoods": 9,
+   "taxonomy": 5,
+   "actions": 2,
+   "people": 2,
+   "home": 1,
+   "agency-directory": 1,
+   "about-dc": 1,
+   "citywide-projects": 1,
+   "community-engagement-and-feedback": 1,
+   "dc-agency-facebook-links": 1,
+   "dc-agency-twitter-links": 1,
+   "dc-agency-youtube-links": 1,
+   "dc-government-organization": 1,
+   "dcgov-accessibility-policy": 1,
+   "initiatives": 1,
+   "organizational-charts-agencies-and-offices-under-mayors-authority": 1,
+   "privacy-and-security": 1,
+   "roles": 1,
+   "terms-and-conditions-use": 1,
+   "submit-feedback-using-ask-mayor": 1
+  },
+  "unfetched": 423,
+  "external_hosts": 217,
+  "method": "link crawl from public pages; sitemap.xml returned HTTP 403"
+ },
+ "services": [
+  {
+   "slug": "accident-report-pd-10-or-incidentoffense-report-pd-251",
+   "title": "Accident Report (PD-10) or Incident/Offense Report (PD-251)",
+   "summary": "Request an official accident or incident report.",
+   "actions": [
+    {
+     "label": "Request an Accident Report (PD-10) or an Incident/Offense Report (PD-251)",
+     "url": "https://mpdc.dc.gov/service/request-accident-report-pd-10-or-incidentoffense-report-pd-251"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/accident-report-pd-10-or-incidentoffense-report-pd-251"
+  },
+  {
+   "slug": "adult-protective-services",
+   "title": "Adult Protective Services",
+   "summary": "Report concerns about an adult who may be harmed, abused, or taken advantage of.",
+   "actions": [
+    {
+     "label": "Learn more: Adult Protective Services",
+     "url": "https://dacl.dc.gov/service/adult-protective-services-0"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/adult-protective-services"
+  },
+  {
+   "slug": "age-friendly-dc",
+   "title": "Age-Friendly DC",
+   "summary": "Learn how DC plans to make the city more accessible, inclusive, and supportive for all ages.",
+   "actions": [
+    {
+     "label": "Learn more",
+     "url": "https://agefriendly.dc.gov/"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/age-friendly-dc"
+  },
+  {
+   "slug": "alzheimers-disease-and-related-dementias",
+   "title": "Alzheimer's Disease and Related Dementias",
+   "summary": "Find information, resources, and support for people living with Alzheimer's disease and other dementias.",
+   "actions": [
+    {
+     "label": "Learn more",
+     "url": "https://dacl.dc.gov/service/alzheimer%E2%80%99s-disease-and-related-dementias"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/alzheimers-disease-and-related-dementias"
+  },
+  {
+   "slug": "benefits-assistance",
+   "title": "Benefits Assistance",
+   "summary": "Get help applying for benefits like Medicaid, the EPD Waiver, and SNAP.",
+   "actions": [
+    {
+     "label": "Learn about benefits and access waivers",
+     "url": "https://dacl.dc.gov/service/benefits-assistance"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/benefits-assistance"
+  },
+  {
+   "slug": "birth-certificate",
+   "title": "Birth Certificate",
+   "summary": "Order a birth certificate.",
+   "actions": [
+    {
+     "label": "Obtain a birth certificate",
+     "url": "https://dchealth.dc.gov/service/birth-certificates"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/birth-certificate"
+  },
+  {
+   "slug": "building-permit",
+   "title": "Building Permit",
+   "summary": "Apply and pay for building permits online.",
+   "actions": [
+    {
+     "label": "Get a building permit",
+     "url": "https://dob.dc.gov/page/get-permit"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/building-permit"
+  },
+  {
+   "slug": "bulk-trash-collection",
+   "title": "Bulk Trash Collection",
+   "summary": "Request a bulk trash collection.",
+   "actions": [
+    {
+     "label": "Request a residential bulk trash collection",
+     "url": "https://311.dc.gov/"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/bulk-trash-collection"
+  },
+  {
+   "slug": "business-license",
+   "title": "Business License",
+   "summary": "Apply for a business license.",
+   "actions": [
+    {
+     "label": "Apply for a business license",
+     "url": "https://dlcp.dc.gov/service/business-licensing-division"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/business-license"
+  },
+  {
+   "slug": "business-resource-center",
+   "title": "Business Resource Center",
+   "summary": "Get training and guidance to help you start, manage, or grow your business.",
+   "actions": [
+    {
+     "label": "Learn how to submit Basic Business License application",
+     "url": "https://dlcp.dc.gov/service/business-resource-center-brc"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/business-resource-center"
+  },
+  {
+   "slug": "caregiver-programs",
+   "title": "Caregiver Programs",
+   "summary": "Find training, support, and short-term relief for unpaid caregivers of seniors and adults with disabilities.",
+   "actions": [
+    {
+     "label": "Explore Caregiver Programs",
+     "url": "https://dacl.dc.gov/service/caregiver-programs"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/caregiver-programs"
+  },
+  {
+   "slug": "case-management",
+   "title": "Case Management",
+   "summary": "Get help finding community programs, benefits, and services for eligible seniors and adults with disabilities.",
+   "actions": [
+    {
+     "label": "Learn more",
+     "url": "https://dacl.dc.gov/service/case-management"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/case-management"
+  },
+  {
+   "slug": "certificate-clean-hands",
+   "title": "Certificate of Clean Hands",
+   "summary": "Verify if you're current on DC tax obligations.",
+   "actions": [
+    {
+     "label": "Learn more",
+     "url": "https://otr.cfo.dc.gov/page/certificate-clean-hands"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/certificate-clean-hands"
+  },
+  {
+   "slug": "cold-weather-information",
+   "title": "Cold Weather Information",
+   "summary": "Stay informed on the season's cold weather.",
+   "actions": [
+    {
+     "label": "Learn More: Cold Weather Information",
+     "url": "https://dhs.dc.gov/extremeweather"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/cold-weather-information"
+  },
+  {
+   "slug": "commercial-vehicles",
+   "title": "Commercial Vehicles",
+   "summary": "Apply for a commercial driver license (CDL).",
+   "actions": [
+    {
+     "label": "Learn more: Commercial Vehicle License",
+     "url": "https://dmv.dc.gov/cdlinfo"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/commercial-vehicles"
+  },
+  {
+   "slug": "community-transition-program",
+   "title": "Community Transition Program",
+   "summary": "Receive guidance, consultation, and more for residents transitioning out of nursing homes and rehab facilities.",
+   "actions": [
+    {
+     "label": "Learn more",
+     "url": "https://dacl.dc.gov/service/dacls-community-transition-program"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/community-transition-program"
+  },
+  {
+   "slug": "corporations",
+   "title": "Corporations",
+   "summary": "Register a business corporation in DC.",
+   "actions": [
+    {
+     "label": "Register your corporation",
+     "url": "https://dlcp.dc.gov/page/corporations-0"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/corporations"
+  },
+  {
+   "slug": "dc-business-portal",
+   "title": "DC Business Portal",
+   "summary": "Use the DC Business Portal to start, update, or expand your business.",
+   "actions": [
+    {
+     "label": "Start or maintain your business",
+     "url": "https://business.dc.gov/en-US/"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/dc-business-portal"
+  },
+  {
+   "slug": "dc-careers",
+   "title": "DC Careers",
+   "summary": "EEO Statement: The District of Columbia Government is an Equal Opportunity Employer. All qualified candidates will receive consideration without regard to race, color, religion, national origin, sex, age, marital…",
+   "actions": [
+    {
+     "label": "Explore careers with DC Government",
+     "url": "https://dc.gov/jobs"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/dc-careers"
+  },
+  {
+   "slug": "death-certificates",
+   "title": "Death Certificates",
+   "summary": "The DC Vital Records Division (DCVRD) maintains death certificates dating back to August 1874. Death records become public after 75 years. All other death records are closed, and certified copies may only be obtained if…",
+   "actions": [
+    {
+     "label": "Learn more",
+     "url": "https://dchealth.dc.gov/service/death-certificates"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/death-certificates"
+  },
+  {
+   "slug": "department-employment-services-does",
+   "title": "Department of Employment Services (DOES)",
+   "summary": "The Department of Employment Services (DOES) mission is to connect District residents, job seekers, and employers to opportunities and resources that empower fair, safe, effective working communities.",
+   "actions": [
+    {
+     "label": "Explore employment services",
+     "url": "https://does.dc.gov/"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/department-employment-services-does"
+  },
+  {
+   "slug": "discrimination-complaint",
+   "title": "Discrimination Complaint",
+   "summary": "You may file a discrimination complaint if you believe you have been discriminated against in employment, housing, public accommodations and educational institutions based on a protected trait in DC . You can also file…",
+   "actions": [
+    {
+     "label": "Learn more about filing a discrimination complaint",
+     "url": "https://ohr.dc.gov/service/file-discrimination-complaint"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/discrimination-complaint"
+  },
+  {
+   "slug": "dpr-senior-leisure-programs",
+   "title": "DPR Senior Leisure Programs",
+   "summary": "If you're looking for a self-directed program, that you can attend and organize at your convenience, DPR has you covered. Explore program offerings that allow you to kick back, relax, play some of your favorite games…",
+   "actions": [
+    {
+     "label": "Explore self-directed programs",
+     "url": "https://dpr.dc.gov/page/senior-leisure-programs"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/dpr-senior-leisure-programs"
+  },
+  {
+   "slug": "dpr-senior-programs",
+   "title": "DPR Senior Programs",
+   "summary": "Below are the various categories of programs for seniors that DPR offers. Scroll through the menu below and sign yourself up to connect with other rec-seeking seniors in your area.",
+   "actions": [
+    {
+     "label": "Learn more: DPR Senior Programs",
+     "url": "https://dpr.dc.gov/page/seniors-programs"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/dpr-senior-programs"
+  },
+  {
+   "slug": "dpr-senior-service-centers",
+   "title": "DPR Senior Service Centers",
+   "summary": "The Department of Parks and Recreation Senior Services Division maintains Senior Services staff and programming at 6 DPR recreation centers and 1 aquatic facility; and offers additional programming for seniors at 11 DPR…",
+   "actions": [
+    {
+     "label": "Find a center near you",
+     "url": "https://dpr.dc.gov/page/dpr-senior-service-centers"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/dpr-senior-service-centers"
+  },
+  {
+   "slug": "dpr-senior-sports",
+   "title": "DPR Senior Sports",
+   "summary": "DPR is committed to promoting active, healthy lifestyles for senior DC residents. As part of that commitment, we offer sports programs specifically designed for seniors. Sign up today and compete against your District…",
+   "actions": [
+    {
+     "label": "Learn more and register to play",
+     "url": "https://dpr.dc.gov/page/senior-sports"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/dpr-senior-sports"
+  },
+  {
+   "slug": "dpr-winter-programs",
+   "title": "DPR Winter Programs",
+   "summary": "Winter programs begin in mid-November and ends in March.",
+   "actions": [
+    {
+     "label": "Browse programs and register today",
+     "url": "https://dprprograms.splashthat.com/"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/dpr-winter-programs"
+  },
+  {
+   "slug": "driver-licenses",
+   "title": "Driver Licenses",
+   "summary": "If you have lived in the District of Columbia for 60 days or more and you drive a vehicle in public, you must get a driver license from DC DMV—unless you are a student, diplomat, active military member, part-time…",
+   "actions": [
+    {
+     "label": "Learn more: Driver Licenses",
+     "url": "https://dmv.dc.gov/service/driver-licenses"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/driver-licenses"
+  },
+  {
+   "slug": "elder-justice",
+   "title": "Elder Justice",
+   "summary": "The Civil Rights and Elder Justice Section protects District elders and vulnerable adults from financial exploitation, including scams that target or disproportionately affect elders. The Section investigates and…",
+   "actions": [
+    {
+     "label": "More information about elder justice",
+     "url": "https://oag.dc.gov/elder-justice"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/elder-justice"
+  },
+  {
+   "slug": "elderly-and-persons-physical-disabilities-waiver-program",
+   "title": "Elderly and Persons with Physical Disabilities Waiver Program",
+   "summary": "Get services and support that help you live safely at home or in assisted living.",
+   "actions": [
+    {
+     "label": "Learn more: EDP Waiver",
+     "url": "https://dacl.dc.gov/service/epd-waiver"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/elderly-and-persons-physical-disabilities-waiver-program"
+  },
+  {
+   "slug": "emergency-shelters",
+   "title": "Emergency Shelters",
+   "summary": "The District is committed to ensuring that people experiencing homelessness have access to shelter from November through March when unsheltered residents are at greatest risk of hypothermia and other cold-weather…",
+   "actions": [
+    {
+     "label": "Find emergency shelters",
+     "url": "https://snow.dc.gov/service/emergency-shelters"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/emergency-shelters"
+  },
+  {
+   "slug": "employee-appeal",
+   "title": "Employee Appeal",
+   "summary": "A District government employee shall initiate an appeal by filing a petition for appeal with the Office of Employee Appeals (OEA). The petition for appeal must be filed within 30 calendar days of the effective date of…",
+   "actions": [
+    {
+     "label": "Learn more",
+     "url": "https://oea.dc.gov/service/file-employee-appeal"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/employee-appeal"
+  },
+  {
+   "slug": "fedsupport",
+   "title": "FedSupport",
+   "summary": "FedSupport is a platform that connects people with services for unemployment, job training, emergency financial aid, and other forms of support.",
+   "actions": [
+    {
+     "label": "Learn more: FedSupport",
+     "url": "https://fedsupport.dc.gov/"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/fedsupport"
+  },
+  {
+   "slug": "foia-request",
+   "title": "FOIA Request",
+   "summary": "The District of Columbia Freedom of Information Act, or FOIA, DC Code §§ 2-531-539, provides that any person has the right to request access to records. All public bodies of the District government are required to…",
+   "actions": [
+    {
+     "label": "Check status of my FOIA Request",
+     "url": "http://myfoia.dc.gov/"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/foia-request"
+  },
+  {
+   "slug": "free-produce-dpr",
+   "title": "Free Produce From DPR",
+   "summary": "Free produce at DPR urban gardens : Weekly from May 12 - November 25, 2026 (weather permitting).",
+   "actions": [
+    {
+     "label": "Click here for locations and more details!",
+     "url": "https://dprveggies.splashthat.com/"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/free-produce-dpr"
+  },
+  {
+   "slug": "free-smoke-alarms",
+   "title": "Free Smoke Alarms",
+   "summary": "The A’sia Sutton Smoke Alarm Giveaway and Installation Program is a DC Fire and EMS Department District-wide initiative to ensure that all District of Columbia homes have working smoke alarms. We are convinced that…",
+   "actions": [
+    {
+     "label": "Learn more about the program",
+     "url": "https://fems.dc.gov/service/free-smoke-alarms"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/free-smoke-alarms"
+  },
+  {
+   "slug": "green-services",
+   "title": "Green Services",
+   "summary": "The Department of Public Works (DPW) offers two ways to request a trash or recycling bin: 1) Call the Citywide Call Center at 311. 2) Submit a service request online through 311.dc.gov .",
+   "actions": [
+    {
+     "label": "Submit a 311 request",
+     "url": "https://311.dc.gov/citizen/s/"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/green-services"
+  },
+  {
+   "slug": "health-insurance-counseling-ship",
+   "title": "Health Insurance Counseling (SHIP)",
+   "summary": "Medicare beneficiaries, their families, and caregivers living in the District of Columbia can access free health insurance information, counseling, education, and assistance through the DC State Health Insurance…",
+   "actions": [
+    {
+     "label": "Learn more",
+     "url": "https://dacl.dc.gov/service/health-insurance-counseling"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/health-insurance-counseling-ship"
+  },
+  {
+   "slug": "healthcare-professional-license",
+   "title": "Healthcare Professional License",
+   "summary": "DC Health promotes health, wellness and equity, across the District, and protects the safety of residents, visitors and those doing business in our nation’s Capital.",
+   "actions": [
+    {
+     "label": "Learn more: DC Health Licensing Services",
+     "url": "https://dchealth.dc.gov/service/professional-license-applications"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/healthcare-professional-license"
+  },
+  {
+   "slug": "holiday-safety-tips-mpd",
+   "title": "Holiday Safety Tips From MPD",
+   "summary": "If you are traveling…",
+   "actions": [
+    {
+     "label": "Keep your holiday safe from crime",
+     "url": "https://mpdc.dc.gov/node/1444376"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/holiday-safety-tips-mpd"
+  },
+  {
+   "slug": "homeowner-resources",
+   "title": "Homeowner Resources",
+   "summary": "The mission of the Department of Housing and Community Development (DHCD) is to create and preserve opportunities for affordable housing and economic development and to revitalize underserved communities in the District…",
+   "actions": [
+    {
+     "label": "Get housing resources",
+     "url": "https://dhcd.dc.gov/service/housing-resource-center"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/homeowner-resources"
+  },
+  {
+   "slug": "household-hazardous-waste-e-cycling-document-shredding",
+   "title": "Household Hazardous Waste, E-cycling & Document Shredding",
+   "summary": "The safe disposal of hazardous household waste (HHW) and unwanted electronic equipment helps prevent the release of dangerous, toxic substances into the environment and protects DPW workers from harm and injury.…",
+   "actions": [
+    {
+     "label": "Drop off your waste near you",
+     "url": "https://dpw.dc.gov/service/household-hazardous-waste-hhw-e-cycling-document-shredding"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/household-hazardous-waste-e-cycling-document-shredding"
+  },
+  {
+   "slug": "information-referralassistance",
+   "title": "Information & Referral/Assistance",
+   "summary": "Information & Referral/Assistance (I&RA) functions as DACL’s intake assessment and referral unit for programs in health education and social services. The unit provides a single, coordinated system for information…",
+   "actions": [
+    {
+     "label": "Learn more: Information & Referral / Assistance",
+     "url": "https://dacl.dc.gov/service/information-referralassistance"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/information-referralassistance"
+  },
+  {
+   "slug": "lead-agencies",
+   "title": "Lead Agencies",
+   "summary": "Our Lead Agencies are neighborhood-based resource centers designed to help you find services without having to leave your own community. These local agencies can work with you directly to identify helpful resources, get…",
+   "actions": [
+    {
+     "label": "Learn more",
+     "url": "https://dacl.dc.gov/service/information-referralassistance"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/lead-agencies"
+  },
+  {
+   "slug": "leaf-collection",
+   "title": "Leaf Collection",
+   "summary": "During leaf season, DPW will provide weekly updates on our current locations and where we’ll be collecting leaves next. Stay tuned for the latest schedules, so you know when our crews will be in your neighborhood.",
+   "actions": [
+    {
+     "label": "Learn more about leaf collection",
+     "url": "https://dpw.dc.gov/leaf"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/leaf-collection"
+  },
+  {
+   "slug": "legal-services-seniors",
+   "title": "Legal Services for Seniors",
+   "summary": "Legal service programs are staffed by attorneys and paralegals who appear on behalf of their clients in administrative actions and proceedings, in addition to offering legal advice and guidance when appropriate. This…",
+   "actions": [
+    {
+     "label": "Access legal services",
+     "url": "https://dacl.dc.gov/service/legal-services-seniors"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/legal-services-seniors"
+  },
+  {
+   "slug": "lgbtq-programs",
+   "title": "LGBTQ Programs",
+   "summary": "No matter how you identify, our LGBTQ programs are designed to create a space of connection for LGBTQ older adults and adults with disabilities.",
+   "actions": [
+    {
+     "label": "Learn about LGBTQ Programs",
+     "url": "https://dacl.dc.gov/service/lgbtq-programs-0"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/lgbtq-programs"
+  },
+  {
+   "slug": "long-term-care-services-epd-waiver-institutional-care",
+   "title": "Long-Term Care Services (EPD Waiver & Institutional Care)",
+   "summary": "Home and Community Based Waivers",
+   "actions": [
+    {
+     "label": "Explore long-term care services",
+     "url": "https://dhcf.dc.gov/service/types-long-term-care-services"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/long-term-care-services-epd-waiver-institutional-care"
+  },
+  {
+   "slug": "marriage-license",
+   "title": "Marriage License",
+   "summary": "The Marriage Bureau issues marriage licenses and certified copies, and authorizes religious and civil celebrants to perform weddings in DC.",
+   "actions": [
+    {
+     "label": "Obtain a marriage license",
+     "url": "https://www.dccourts.gov/services/marriage-matters"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/marriage-license"
+  },
+  {
+   "slug": "my-school-dc",
+   "title": "My School DC",
+   "summary": "My School DC is the common application and public school lottery for participating public and public charter schools in the District that serve PK3 – Grade 12. My School DC, in partnership with DC Public Schools (DCPS)…",
+   "actions": [
+    {
+     "label": "Complete a My School DC application",
+     "url": "https://www.myschooldc.org/"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/my-school-dc"
+  },
+  {
+   "slug": "mytaxdcgov",
+   "title": "MyTax.DC.gov",
+   "summary": "MyTax.DC.gov is the Office of Tax and Revenue’s (OTR) online tax system. The system houses individual income, business, and real property taxes and fees administered by OTR. It represents the many ways that OTR is at…",
+   "actions": [
+    {
+     "label": "Go to MyTax DC",
+     "url": "https://mytax.dc.gov/_/"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/mytaxdcgov"
+  },
+  {
+   "slug": "new-business-registration",
+   "title": "New Business Registration",
+   "summary": "All new businesses seeking to register with the District of Columbia must have the following information available to complete the FR-500 New Business Registration .",
+   "actions": [
+    {
+     "label": "Learn More: New Business Registration",
+     "url": "https://otr.cfo.dc.gov/page/new-business-registration"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/new-business-registration"
+  },
+  {
+   "slug": "nutrition-seniors",
+   "title": "Nutrition for Seniors",
+   "summary": "In order to thrive, you need food that tastes good and is good for you. Our nutrition programs are designed to serve seniors 60+ and adults with disabilities, whether it’s at one of our community dining sites or through…",
+   "actions": [
+    {
+     "label": "Learn more: Find Nutrition Programs",
+     "url": "https://dacl.dc.gov/service/nutrition"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/nutrition-seniors"
+  },
+  {
+   "slug": "occupational-skills-training",
+   "title": "Occupational Skills Training",
+   "summary": "The Department of Employment Services (DOES) mission is to connect District residents, job seekers, and employers to opportunities and resources that empower fair, safe, effective working communities.",
+   "actions": [
+    {
+     "label": "Learn more: Occupational Skills Training",
+     "url": "https://does.dc.gov/service/occupational-skills-training"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/occupational-skills-training"
+  },
+  {
+   "slug": "otr-recorder-deeds",
+   "title": "OTR Recorder of Deeds",
+   "summary": "The Recorder of Deeds lets you view document images and index information online from August 1921 to today. We use the latest technology to give the best service and support to people in the District of Columbia and…",
+   "actions": [
+    {
+     "label": "Learn More: Recorder of Deeds - Document Images",
+     "url": "https://otr.cfo.dc.gov/service/recorder-deeds-document-images"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/otr-recorder-deeds"
+  },
+  {
+   "slug": "out-state-driver-licenses",
+   "title": "Out-of-State Driver Licenses",
+   "summary": "Converting Out-of-State Driver Licenses",
+   "actions": [
+    {
+     "label": "Learn more: Out-of-State Driver Licenses",
+     "url": "https://dmv.dc.gov/service/convert-out-state-driver-licenses"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/out-state-driver-licenses"
+  },
+  {
+   "slug": "parking-tickets",
+   "title": "Parking Tickets",
+   "summary": "If you are going to contest a ticket , do not pay the fine or penalty. Once a ticket is paid, you are no longer able to contest it .",
+   "actions": [
+    {
+     "label": "Pay Parking Tickets",
+     "url": "http://dmv.dc.gov/service/pay-tickets"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/parking-tickets"
+  },
+  {
+   "slug": "parks",
+   "title": "Parks",
+   "summary": "Washington, DC, has the nation’s best park system , according to the Trust for Public Land. This means that no matter which ward you call home, DPR has a great park for you and your family, just minutes away from your…",
+   "actions": [
+    {
+     "label": "Learn more: Visit DPR",
+     "url": "https://dpr.dc.gov/"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/parks"
+  },
+  {
+   "slug": "patrol-services",
+   "title": "Patrol Services",
+   "summary": "There are seven police districts in Washington, DC, and each police district is divided into three sectors, which are groups of Police Service Areas (PSAs). There are a total of 57 PSAs in the District of Columbia. Each…",
+   "actions": [
+    {
+     "label": "Learn More: Police Districts and Police Service Areas",
+     "url": "https://mpdc.dc.gov/patrolservices"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/patrol-services"
+  },
+  {
+   "slug": "police-clearances-arrest-and-criminal-history-section",
+   "title": "Police Clearances (Arrest and Criminal History Section)",
+   "summary": "The Arrest and Criminal History Section provides police clearances to the general public for many of the following needs: employment, licensing, adoption, apartment rental, hackers (taxicabs), or FL-20 for overseas or…",
+   "actions": [
+    {
+     "label": "Learn More: Police Clearances",
+     "url": "https://mpdc.dc.gov/service/police-clearances-arrest-and-criminal-history-section"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/police-clearances-arrest-and-criminal-history-section"
+  },
+  {
+   "slug": "police-report",
+   "title": "Police Report",
+   "summary": "Using the Online Reporting Tool, you can report the following types of incidents:",
+   "actions": [
+    {
+     "label": "File a police report",
+     "url": "https://mpdc.dc.gov/service/file-police-report"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/police-report"
+  },
+  {
+   "slug": "pools",
+   "title": "Pools",
+   "summary": "For a complete list of DPR indoor pools, outdoor pools, and spray parks, use the links below:",
+   "actions": [
+    {
+     "label": "Find a pool near you",
+     "url": "https://dpr.dc.gov/findapool"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/pools"
+  },
+  {
+   "slug": "pothole-repair",
+   "title": "Pothole Repair",
+   "summary": "You can request pothole repair services by calling the Mayor's Citywide Call Center at 311 or by completing a service request online using the District government's Service Request Center . Please indicate the pothole…",
+   "actions": [
+    {
+     "label": "Report a pothole for repair",
+     "url": "https://ddot.dc.gov/service/pothole-repair"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/pothole-repair"
+  },
+  {
+   "slug": "property-taxes",
+   "title": "Property Taxes",
+   "summary": "Real property is taxed based on its classification. Classification is the grouping of properties based on similar use. Properties in different classes are taxed at different rates.",
+   "actions": [
+    {
+     "label": "Access real property tax information",
+     "url": "https://otr.cfo.dc.gov/page/real-property-tax-database-search"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/property-taxes"
+  },
+  {
+   "slug": "qualified-medicare-beneficiaries-qmb-program",
+   "title": "Qualified Medicare Beneficiaries (QMB) Program",
+   "summary": "The Qualified Medicare Beneficiary (QMB) program, administered by DC Medicaid, provides secondary insurance coverage to Medicare beneficiaries who live in the District and have limited income. For 2026, individuals with…",
+   "actions": [
+    {
+     "label": "Learn more",
+     "url": "https://dacl.dc.gov/service/qualified-medicare-beneficiaries-qmb-program"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/qualified-medicare-beneficiaries-qmb-program"
+  },
+  {
+   "slug": "recorder-deeds",
+   "title": "Recorder of Deeds",
+   "summary": "The Recorder of Deeds, an administration in the Office of Tax and Revenue, is the official repository of all land records and general public instruments for the District of Columbia. The office is responsible for the…",
+   "actions": [
+    {
+     "label": "Learn more",
+     "url": "https://otr.cfo.dc.gov/page/recorder-deeds"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/recorder-deeds"
+  },
+  {
+   "slug": "resident-snow-team",
+   "title": "Resident Snow Team",
+   "summary": "Mayor Bowser needs you to serve on the DC Resident Snow Team. Help your neighbors stay safe this winter. Serve DC needs your help clearing sidewalks and front walkways for our seniors and residents with disabilities…",
+   "actions": [
+    {
+     "label": "Sign up to volunteer",
+     "url": "https://snow.dc.gov/service/resident-snow-team"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/resident-snow-team"
+  },
+  {
+   "slug": "residential-development",
+   "title": "Residential Development",
+   "summary": "The Inclusionary Zoning (IZ) Program requires that most new (and some renovated) residential developments include some affordable homes. IZ homes are apartments for rent or condos/townhomes for sale.",
+   "actions": [
+    {
+     "label": "Apply for the program",
+     "url": "https://dhcd.dc.gov/service/inclusionary-zoning-iz-affordable-housing-program"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/residential-development"
+  },
+  {
+   "slug": "residential-parking-permits",
+   "title": "Residential Parking Permits",
+   "summary": "DC DMV will issue a residential parking permit (RPP) to allow any DC DMV-registered private vehicle or vehicle with reciprocity to be parked without restriction in the permit area of the vehicle’s registered address.",
+   "actions": [
+    {
+     "label": "Obtain a residential parking permit",
+     "url": "https://dmv.dc.gov/service/residential-parking-permits"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/residential-parking-permits"
+  },
+  {
+   "slug": "respond-ticket",
+   "title": "Respond to a Ticket",
+   "summary": "When you are issued a parking, photo enforcement or minor moving violation ticket in the District, please visit the understanding the ticket timeline webpage to know your options.",
+   "actions": [
+    {
+     "label": "Respond to a Ticket",
+     "url": "https://dmv.dc.gov/service/respond-ticket"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/respond-ticket"
+  },
+  {
+   "slug": "safe-home-program",
+   "title": "Safe at Home Program",
+   "summary": "The Department of Aging and Community Living’s Safe at Home program provides in-home preventative adaptations to reduce the risk of falls for District residents age 60 and older and adults 18 and over living with…",
+   "actions": [
+    {
+     "label": "Learn more: Safe at Home Program",
+     "url": "https://dacl.dc.gov/service/safe-home"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/safe-home-program"
+  },
+  {
+   "slug": "search-file-pay-taxes-online",
+   "title": "Search, File, Pay Taxes Online",
+   "summary": "",
+   "actions": [
+    {
+     "label": "File and pay your taxes online",
+     "url": "https://mytax.dc.gov/_/"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/search-file-pay-taxes-online"
+  },
+  {
+   "slug": "senior-citizendisabled-property-tax-relief",
+   "title": "Senior Citizen/Disabled Property Tax Relief",
+   "summary": "In Washington, DC, senior homeowners can reduce their property taxes by combining the Homestead Deduction with the Senior Citizen Property Tax Reduction, cutting taxes by up to 50% if eligibility requirements are met.",
+   "actions": [
+    {
+     "label": "Learn how to apply",
+     "url": "https://otr.cfo.dc.gov/publication/how-apply-homestead-deduction-or-senior-citizendisabled-property-tax-relief"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/senior-citizendisabled-property-tax-relief"
+  },
+  {
+   "slug": "senior-dental-services-program",
+   "title": "Senior Dental Services Program",
+   "summary": "Evening, weekend and same-day are appointments available.",
+   "actions": [],
+   "source": "https://beta.dc.gov/services/senior-dental-services-program"
+  },
+  {
+   "slug": "senior-driver-information",
+   "title": "Senior Driver Information",
+   "summary": "DC DMV understands that mobility and independence are crucial to all District residents, and seniors are no exception. We will work with you to ensure you can continue to safely drive. In some cases, you may have to…",
+   "actions": [
+    {
+     "label": "Learn more",
+     "url": "https://dmv.dc.gov/service/senior-driver-information"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/senior-driver-information"
+  },
+  {
+   "slug": "single-family-residential-rehabilitation-program-sfrrp",
+   "title": "Single Family Residential Rehabilitation Program (SFRRP)",
+   "summary": "DHCD's Single Family Residential Rehabilitation Program (SFRRP) administers grants for roof repairs and/or modification to eliminate barriers to accessibility for persons with mobility or other physical impairments.…",
+   "actions": [
+    {
+     "label": "Learn more",
+     "url": "https://dhcd.dc.gov/SFRRP"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/single-family-residential-rehabilitation-program-sfrrp"
+  },
+  {
+   "slug": "snow-closures",
+   "title": "Snow Closures",
+   "summary": "The snow emergency will remain in effect until an announcement is made that it has been lifted. Motorists are asked to tune into television and radio broadcast stations or go to snow.dc.gov for a notice that the snow…",
+   "actions": [
+    {
+     "label": "Find information about delays and closures",
+     "url": "https://snow.dc.gov/service/snow-closures"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/snow-closures"
+  },
+  {
+   "slug": "snow-emergency",
+   "title": "Snow Emergency",
+   "summary": "Snow Emergency Routes (SERs) are indicated by red and white signs posted along the District’s larger commercial streets. Generally, SERs are our rush hour streets.",
+   "actions": [
+    {
+     "label": "Learn More: Snow Emergency",
+     "url": "https://snow.dc.gov/service/snow-emergency"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/snow-emergency"
+  },
+  {
+   "slug": "snow-season-faq-guide",
+   "title": "Snow Season FAQ Guide",
+   "summary": "When the DC Snow Team deploys, residential routes are treated simultaneously with commercial routes. After heavy plows finish their routes, they are redeployed to support the light plows working on residential routes.",
+   "actions": [
+    {
+     "label": "Learn about our snow plowing process",
+     "url": "https://snow.dc.gov/page/frequently-asked-questions-0"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/snow-season-faq-guide"
+  },
+  {
+   "slug": "social-work-licensing",
+   "title": "Social Work Licensing",
+   "summary": "The District of Columbia Department of Health, Health Regulation and Licensing Administration (HRLA) is excited to announce the opening of our new online licensing system. Effective immediately, any healthcare provider…",
+   "actions": [
+    {
+     "label": "Learn more",
+     "url": "https://dchealth.dc.gov/service/social-work-licensing"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/social-work-licensing"
+  },
+  {
+   "slug": "space-location-permit",
+   "title": "Space (Location) Permit",
+   "summary": "Are you planning a meeting, practice, game or event and need a great location to host your family, friends, associates or co-workers? Look no further! The DC Department of Parks and Recreation is proud to provide the…",
+   "actions": [
+    {
+     "label": "Learn more: Visit DPR",
+     "url": "https://dpr.dc.gov/permits"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/space-location-permit"
+  },
+  {
+   "slug": "spring-summer-readiness-operations",
+   "title": "Spring-Summer Readiness Operations",
+   "summary": "The Department of General Services (DGS) performs Spring Summer Readiness Operations annually to reduce the likelihood of parks and other resources from being taken off-line for mid-season repairs.",
+   "actions": [
+    {
+     "label": "Learn more",
+     "url": "https://dgs.dc.gov/page/spring-summer-readiness-operations"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/spring-summer-readiness-operations"
+  },
+  {
+   "slug": "summer-camps",
+   "title": "Summer Camps",
+   "summary": "Click here for mobile-friendly DPR Summer Camp information",
+   "actions": [
+    {
+     "label": "Learn more: DPR's 2026 Summer Camp",
+     "url": "https://dpr.dc.gov/service/2026-summer-camps"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/summer-camps"
+  },
+  {
+   "slug": "supplemental-nutrition-assistance-program-snap",
+   "title": "Supplemental Nutrition Assistance Program (SNAP)",
+   "summary": "The District of Columbia’s (District) Supplemental Nutrition Assistance Program (SNAP) (formerly known as Food Stamps) helps low-income individuals and families by providing monthly benefits to purchase food. SNAP…",
+   "actions": [
+    {
+     "label": "Supplemental Nutrition Assistance Program (SNAP)",
+     "url": "https://dhs.dc.gov/service/supplemental-nutrition-assistance-program-snap"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/supplemental-nutrition-assistance-program-snap"
+  },
+  {
+   "slug": "talent-capital-ai",
+   "title": "Talent Capital AI",
+   "summary": "Mayor Bowser recently launched Talent Capital, a state-of-the-art technology platform that connects displaced workers to jobs and offers new, tailored training and career resources.",
+   "actions": [
+    {
+     "label": "Visit Talent AI",
+     "url": "https://talentcapital.ai/"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/talent-capital-ai"
+  },
+  {
+   "slug": "tax-forms-instructions",
+   "title": "Tax Forms & Instructions",
+   "summary": "Access all District of Columbia tax forms and instruction booklets in one place. Whether you are filing individual income taxes, business taxes, property-related taxes or specialized tax types, this page provides direct…",
+   "actions": [
+    {
+     "label": "Learn More: Tax Refund",
+     "url": "https://mytax.dc.gov/_/"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/tax-forms-instructions"
+  },
+  {
+   "slug": "tax-refund",
+   "title": "Tax Refund",
+   "summary": "",
+   "actions": [
+    {
+     "label": "Learn More: Tax Refund",
+     "url": "https://mytax.dc.gov/_/"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/tax-refund"
+  },
+  {
+   "slug": "ticket-contesting",
+   "title": "Ticket Contesting",
+   "summary": "If you believe a ticket was wrongly issued, you may contest it and request a dismissal . To do so, provide DC DMV with all the information and documentation that supports your reasons for contesting.",
+   "actions": [
+    {
+     "label": "Learn more: Contest a Ticket",
+     "url": "https://dmv.dc.gov/service/how-contest-ticket"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/ticket-contesting"
+  },
+  {
+   "slug": "tips-avoid-scams",
+   "title": "Tips to Avoid Scams",
+   "summary": "As demand for flights and hotels increases, fraudulent websites and fake agents start advertising exclusive travel upgrades or insurance deals. A recent Federal Trade Commission report reveals that 55,000 Americans…",
+   "actions": [
+    {
+     "label": "Protect yourself from scams",
+     "url": "https://disb.dc.gov/node/1807236"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/tips-avoid-scams"
+  },
+  {
+   "slug": "tis-season-recycle",
+   "title": "Tis the Season to Recycle",
+   "summary": "Holidays are all about cooking delicious meals. This holiday, think about reducing wasted food in your kitchen.",
+   "actions": [
+    {
+     "label": "Get tips on waste prevention",
+     "url": "https://zerowaste.dc.gov/holiday"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/tis-season-recycle"
+  },
+  {
+   "slug": "traffic-safety-input",
+   "title": "Traffic Safety Input",
+   "summary": "DDOT is committed to making District streets safer for all roadway users while providing multimodal mobility and access for residents, visitors, and commercial users. A combination of trafﬁc control devices and trafﬁc…",
+   "actions": [
+    {
+     "label": "Explore all Traffic Safety Input (TSI) service requests",
+     "url": "https://ddot.dc.gov/service/traffic-safety-input"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/traffic-safety-input"
+  },
+  {
+   "slug": "traffic-signals",
+   "title": "Traffic Signals",
+   "summary": "You can request traffic signal services by calling the Mayor's Citywide Call Center at 311 or completing a service request online at https://311.dc.gov/citizen/s/ . Please identify the specific location of traffic…",
+   "actions": [
+    {
+     "label": "Learn more",
+     "url": "https://ddot.dc.gov/service/traffic-signals"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/traffic-signals"
+  },
+  {
+   "slug": "transport-dc",
+   "title": "Transport DC",
+   "summary": "Transport DC is a premium alternative transportation service for WMATA Metro Access customers. Transport DC provides taxicab rides to and from any location within DC.",
+   "actions": [
+    {
+     "label": "Transport DC",
+     "url": "https://dfhv.dc.gov/service/transport-dc"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/transport-dc"
+  },
+  {
+   "slug": "transportation-seniors",
+   "title": "Transportation for Seniors",
+   "summary": "To live boldly you need to move boldly. That’s why the Department of Aging and Community Living (DACL) connects you with a variety of transportation services designed to meet your mobility needs—whatever they may be.…",
+   "actions": [
+    {
+     "label": "Learn more: Find Transportation",
+     "url": "https://dacl.dc.gov/service/transportation"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/transportation-seniors"
+  },
+  {
+   "slug": "unemployment-compensation",
+   "title": "Unemployment Compensation",
+   "summary": "The Department of Employment Services (DOES) mission is to connect District residents, job seekers, and employers to opportunities and resources that empower fair, safe, effective working communities.",
+   "actions": [
+    {
+     "label": "Learn more",
+     "url": "https://does.dc.gov/page/unemployment-compensation"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/unemployment-compensation"
+  },
+  {
+   "slug": "utility-discount-program",
+   "title": "Utility Discount Program",
+   "summary": "The Utility Discount Program assists low-income District residents reduce utility costs. To qualify, you must meet income guidelines (listed below), and utility bills must be in the applicant's name.",
+   "actions": [
+    {
+     "label": "Receive discounts on your utility bills",
+     "url": "https://doee.dc.gov/udp"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/utility-discount-program"
+  },
+  {
+   "slug": "vehicle-registration",
+   "title": "Vehicle Registration",
+   "summary": "Every day, DC DMV directly serves an average of 3,200 District residents—and non-residents—more than almost any other District government agency. DC DMV provides service to more than 623,000 licensed drivers or…",
+   "actions": [
+    {
+     "label": "Learn more: Register My Vehicle",
+     "url": "https://dmv.dc.gov/service/vehicle-registrations"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/vehicle-registration"
+  },
+  {
+   "slug": "vehicle-registration-renewals",
+   "title": "Vehicle Registration Renewals",
+   "summary": "A renewal notice from DC DMV will be sent to the customer via mail or email, 60 calendar days before the current vehicle registration expires . Vehicles must have a valid inspection to renew the registration. Also, to…",
+   "actions": [
+    {
+     "label": "Vehicle Registration Renewals",
+     "url": "https://dmv.dc.gov/service/vehicle-registration-renewals"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/vehicle-registration-renewals"
+  },
+  {
+   "slug": "verification-health-license",
+   "title": "Verification of Health License",
+   "summary": "DC Health Online Verifications",
+   "actions": [
+    {
+     "label": "Learn More: Get a Verification of your License",
+     "url": "https://dchealth.dc.gov/service/get-verification-your-license"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/verification-health-license"
+  },
+  {
+   "slug": "veteran-services",
+   "title": "Veteran Services",
+   "summary": "",
+   "actions": [
+    {
+     "label": "For more information visit Mayor’s Office of Veterans Affairs",
+     "url": "https://communityaffairs.dc.gov/mova"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/veteran-services"
+  },
+  {
+   "slug": "villages",
+   "title": "Villages",
+   "summary": "Villages help elders stay at home in their neighborhoods. A Village is neighborhood- based nonprofit membership organization supported by volunteers. A Village makes it easier for older neighbors to continue living…",
+   "actions": [
+    {
+     "label": "Learn more: Villages",
+     "url": "https://dacl.dc.gov/service/villages"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/villages"
+  },
+  {
+   "slug": "visitor-parking-permits",
+   "title": "Visitor Parking Permits",
+   "summary": "The District Department of Transportation (DDOT’s) new ParkDC program combines the former annual visitor parking pass and the temporary (15-day) parking permits. You must have a valid District DMV driver’s license or…",
+   "actions": [
+    {
+     "label": "Visitor Parking Permits",
+     "url": "https://dmv.dc.gov/service/visitor-parking-permits"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/visitor-parking-permits"
+  },
+  {
+   "slug": "volunteer-opportunities",
+   "title": "Volunteer Opportunities",
+   "summary": "As a District Government agency dedicated to promoting service as an innovative, sustainable solution to meet community needs.",
+   "actions": [
+    {
+     "label": "Learn more",
+     "url": "https://dacl.dc.gov/service/dacl-volunteer-opportunities"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/volunteer-opportunities"
+  },
+  {
+   "slug": "winter-district",
+   "title": "Winter in the District",
+   "summary": "Serve DC, the Mayor's Office on Volunteerism's DC Volunteer Snow Program , matches volunteers with senior residents and those with access and functional needs for free snow removal services in the aftermath of a winter…",
+   "actions": [
+    {
+     "label": "Learn more",
+     "url": "https://servedc.galaxydigital.com/agency/detail/?agency_id=80477"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/winter-district"
+  },
+  {
+   "slug": "winter-wellness",
+   "title": "Winter Wellness",
+   "summary": "The Department of Parks and Recreation offers a number of activities and programs to enhance the quality of life and wellness of District residents. Our programs are held citywide at hundreds of beautiful open spaces…",
+   "actions": [
+    {
+     "label": "Attend events or sign up for programs",
+     "url": "https://dpr.dc.gov/page/events-programs"
+    }
+   ],
+   "source": "https://beta.dc.gov/services/winter-wellness"
+  }
+ ],
+ "agencies": [
+  {
+   "name": "Administrative Hearings, Office of",
+   "url": "https://oah.dc.gov/"
+  },
+  {
+   "name": "Advisory Neighborhood Commissions, Office of",
+   "url": "https://oanc.dc.gov/"
+  },
+  {
+   "name": "African American Affairs, Mayor’s Office on",
+   "url": "https://communityaffairs.dc.gov/moaaa"
+  },
+  {
+   "name": "Aging and Community Living, Department of",
+   "url": "https://dacl.dc.gov/"
+  },
+  {
+   "name": "Arts and Humanities, Commission on the",
+   "url": "https://dcarts.dc.gov/"
+  },
+  {
+   "name": "Asian and Pacific Islander Affairs, Mayor's Office on",
+   "url": "https://communityaffairs.dc.gov/moapia"
+  },
+  {
+   "name": "Attorney General, Office of the",
+   "url": "https://oag.dc.gov/"
+  },
+  {
+   "name": "Behavioral Health, Department of",
+   "url": "https://dbh.dc.gov/"
+  },
+  {
+   "name": "Buildings, Department of",
+   "url": "https://dob.dc.gov/"
+  },
+  {
+   "name": "Campaign Finance, Office",
+   "url": "https://ocf.dc.gov/"
+  },
+  {
+   "name": "Child and Family Services Agency",
+   "url": "https://cfsa.dc.gov/#gsc.tab=0"
+  },
+  {
+   "name": "Child Support Services Division",
+   "url": "https://oag.dc.gov/child-support-services"
+  },
+  {
+   "name": "City Administrator, Office of the",
+   "url": "https://oca.dc.gov/"
+  },
+  {
+   "name": "Community Affairs, Office of",
+   "url": "https://communityaffairs.dc.gov/"
+  },
+  {
+   "name": "Community Relations and Services, Mayor's Office of",
+   "url": "https://mocrs.dc.gov/"
+  },
+  {
+   "name": "Contract Appeals Board",
+   "url": "https://cab.dc.gov/"
+  },
+  {
+   "name": "Corrections, Department of",
+   "url": "https://doc.dc.gov/"
+  },
+  {
+   "name": "Criminal Code Revision Commission",
+   "url": "https://ccrc.dc.gov/"
+  },
+  {
+   "name": "Criminal Justice Coordinating Council",
+   "url": "https://cjcc.dc.gov/"
+  },
+  {
+   "name": "DC-Net",
+   "url": "https://dcnet.dc.gov/"
+  },
+  {
+   "name": "Disability Rights, Office of",
+   "url": "https://odr.dc.gov/"
+  },
+  {
+   "name": "Disability Services, Department of",
+   "url": "https://dds.dc.gov/"
+  },
+  {
+   "name": "Emergency and Safety Alliance",
+   "url": "https://esa.dc.gov"
+  },
+  {
+   "name": "Employee Appeals, Office of",
+   "url": "https://oea.dc.gov/"
+  },
+  {
+   "name": "Employment Services, Department of",
+   "url": "https://does.dc.gov"
+  },
+  {
+   "name": "Energy & Environment, Department of",
+   "url": "https://doee.dc.gov"
+  },
+  {
+   "name": "Ethics and Government Accountability, Board of",
+   "url": "https://bega.dc.gov"
+  },
+  {
+   "name": "For-Hire Vehicles, DC Department of",
+   "url": "https://dfhv.dc.gov"
+  },
+  {
+   "name": "General Services, Department of",
+   "url": "https://dgs.dc.gov/"
+  },
+  {
+   "name": "Government Operations Cluster",
+   "url": "https://goc.dc.gov/"
+  },
+  {
+   "name": "Health and Human Services, Office of the Deputy Mayor for",
+   "url": "https://dmhhs.dc.gov/"
+  },
+  {
+   "name": "Health Benefit Exchange Authority",
+   "url": "https://hbx.dc.gov/"
+  },
+  {
+   "name": "Health Care Finance, Department",
+   "url": "https://dhcf.dc.gov/"
+  },
+  {
+   "name": "Health Reform",
+   "url": "https://dc.gov/agency/health-reform"
+  },
+  {
+   "name": "Homeland Security and Emergency Management Agency",
+   "url": "https://hsema.dc.gov/"
+  },
+  {
+   "name": "Homelessness, Interagency Council on",
+   "url": "https://ich.dc.gov/"
+  },
+  {
+   "name": "Human Resources, Department of",
+   "url": "https://dchr.dc.gov/"
+  },
+  {
+   "name": "Human Services, Department of",
+   "url": "https://dhs.dc.gov/"
+  },
+  {
+   "name": "Inspector General, Office of the",
+   "url": "https://www.oig.dc.gov/"
+  },
+  {
+   "name": "Insurance, Securities and Banking, Department of",
+   "url": "https://disb.dc.gov/"
+  },
+  {
+   "name": "Judicial Disabilities and Tenure, Commission on",
+   "url": "https://cjdt.dc.gov/"
+  },
+  {
+   "name": "Judicial Nomination Commission",
+   "url": "https://jnc.dc.gov/"
+  },
+  {
+   "name": "Labor Relations and Collective Bargaining, Office of",
+   "url": "https://olrcb.dc.gov/"
+  },
+  {
+   "name": "Library, DC Public",
+   "url": "https://www.dclibrary.org/"
+  },
+  {
+   "name": "Licensing and Consumer Protection, Department of",
+   "url": "https://dlcp.dc.gov/"
+  },
+  {
+   "name": "Mayor, Executive Office of the",
+   "url": "https://mayor.dc.gov/"
+  },
+  {
+   "name": "Metropolitan Police Department",
+   "url": "https://mpdc.dc.gov/"
+  },
+  {
+   "name": "Partnerships and Grant Services, Office of",
+   "url": "https://dc.gov/agency/office-partnerships-and-grant-services"
+  },
+  {
+   "name": "Planning and Economic Development, Office of Deputy Mayor",
+   "url": "https://dmped.dc.gov/"
+  },
+  {
+   "name": "Planning, Office",
+   "url": "https://planning.dc.gov/"
+  },
+  {
+   "name": "Police Complaints, Office of",
+   "url": "https://policecomplaints.dc.gov/"
+  },
+  {
+   "name": "Public Employee Relations Board",
+   "url": "https://dc.gov/agency/public-employee-relations-board"
+  },
+  {
+   "name": "Public Schools, DC",
+   "url": "https://dcps.dc.gov/"
+  },
+  {
+   "name": "Public Works, Department of",
+   "url": "https://dpw.dc.gov/"
+  },
+  {
+   "name": "Real Property Tax Appeals Commission",
+   "url": "https://rptac.dc.gov/"
+  },
+  {
+   "name": "Rental Housing Commission",
+   "url": "https://rhc.dc.gov/"
+  },
+  {
+   "name": "Retirement Board, DC",
+   "url": "https://dcrb.dc.gov/"
+  },
+  {
+   "name": "Safe Passage",
+   "url": "https://safepassage.dc.gov/"
+  },
+  {
+   "name": "Secretary, Office of the",
+   "url": "https://os.dc.gov"
+  },
+  {
+   "name": "Senior Advisor, Office of the",
+   "url": "https://osa.dc.gov/"
+  },
+  {
+   "name": "Sentencing Commission, DC",
+   "url": "https://scdc.dc.gov/"
+  },
+  {
+   "name": "Serve DC",
+   "url": "https://communityaffairs.dc.gov/servedc"
+  },
+  {
+   "name": "Tenant Advocate, Office",
+   "url": "https://ota.dc.gov/"
+  },
+  {
+   "name": "Transportation, Department of",
+   "url": "https://ddot.dc.gov/"
+  },
+  {
+   "name": "Veterans Affairs, Office of",
+   "url": "https://communityaffairs.dc.gov/mova"
+  },
+  {
+   "name": "Youth Advisory Council, DC",
+   "url": "https://dcyac.dc.gov/"
+  },
+  {
+   "name": "Zoning, Office of",
+   "url": "https://dcoz.dc.gov/"
+  }
+ ],
+ "events": [
+  {
+   "title": "202Creates Month 10th Anniversary",
+   "when": "",
+   "where": "",
+   "source": "https://beta.dc.gov/events/202creates-month-10th-anniversary"
+  },
+  {
+   "title": "39th Annual 17th Street High Heel Race",
+   "when": "",
+   "where": "",
+   "source": "https://beta.dc.gov/events/39th-annual-17th-street-high-heel-race"
+  },
+  {
+   "title": "Art Bank Program",
+   "when": "",
+   "where": "",
+   "source": "https://beta.dc.gov/events/art-bank-program"
+  },
+  {
+   "title": "DC Art Now 2026 Will Be on View at the CAH Eye Street Gallery Through December 2026",
+   "when": "",
+   "where": "",
+   "source": "https://beta.dc.gov/events/dc-art-now-2026-will-be-view-cah-eye-street-gallery-through-december-2026"
+  },
+  {
+   "title": "Doggie Day Swim DC",
+   "when": "September 12, 2026",
+   "where": "12 pm – 4 pm",
+   "source": "https://beta.dc.gov/events/doggie-day-swim-dc"
+  },
+  {
+   "title": "DPR Fort Dupont Ice Arena",
+   "when": "",
+   "where": "",
+   "source": "https://beta.dc.gov/events/dpr-fort-dupont-ice-arena"
+  },
+  {
+   "title": "DPR Winter Programs",
+   "when": "",
+   "where": "",
+   "source": "https://beta.dc.gov/events/dpr-winter-programs"
+  },
+  {
+   "title": "Free Skate Fridays at DPR Fort Dupont Ice Arena",
+   "when": "Join DPR Fort Dupont Ice Arena every Friday through September 4, 2026 from 10 am to 8 pm.",
+   "where": "",
+   "source": "https://beta.dc.gov/events/free-skate-fridays-dpr-fort-dupont-ice-arena"
+  },
+  {
+   "title": "Free Weekly Produce at DPR Urban Gardens Through November 25, 2026",
+   "when": "Free produce at DPR urban gardens : Weekly through November 25, 2026 (weather permitting).",
+   "where": "",
+   "source": "https://beta.dc.gov/events/free-weekly-produce-dpr-urban-gardens-through-november-25-2026"
+  },
+  {
+   "title": "Friends and Family Day",
+   "when": "",
+   "where": "",
+   "source": "https://beta.dc.gov/events/friends-and-family-day"
+  },
+  {
+   "title": "Frosted at Franklin Park 2026",
+   "when": "November 13, 2026 4:30 pm - January 9, 2027 7:00 am",
+   "where": "Franklin Park",
+   "source": "https://beta.dc.gov/events/frosted-franklin-park-2026"
+  },
+  {
+   "title": "Halloween Community Party",
+   "when": "",
+   "where": "",
+   "source": "https://beta.dc.gov/events/halloween-community-party"
+  },
+  {
+   "title": "Juneteenth for the City",
+   "when": "",
+   "where": "",
+   "source": "https://beta.dc.gov/events/juneteenth-city"
+  },
+  {
+   "title": "National Veterans Parade",
+   "when": "",
+   "where": "",
+   "source": "https://beta.dc.gov/events/national-veterans-parade"
+  },
+  {
+   "title": "Riggs Halloween Bash 2026",
+   "when": "",
+   "where": "",
+   "source": "https://beta.dc.gov/events/riggs-halloween-bash-2026"
+  },
+  {
+   "title": "Senior Drip Pool Party",
+   "when": "",
+   "where": "",
+   "source": "https://beta.dc.gov/events/senior-drip-pool-party"
+  },
+  {
+   "title": "Thriller Flash Mob",
+   "when": "",
+   "where": "",
+   "source": "https://beta.dc.gov/events/thriller-flash-mob"
+  }
+ ],
+ "news": [
+  {
+   "title": "Mayor Bowser Public Calendar for Thursday, December 24 - Friday, December 25, 2026",
+   "date": "2026-12-24",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-thursday-december-24-friday-december-25-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Wednesday, December 23, 2026",
+   "date": "2026-12-23",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-wednesday-december-23-2026"
+  },
+  {
+   "title": "Merry Christmas and Happy Holidays!",
+   "date": "2026-12-23",
+   "source": "https://beta.dc.gov/news/merry-christmas-and-happy-holidays-1"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Tuesday, December 22, 2026",
+   "date": "2026-12-22",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-tuesday-december-22-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Monday, December 21, 2026",
+   "date": "2026-12-21",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-monday-december-21-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Saturday, December 19 - Sunday, December 20, 2026",
+   "date": "2026-12-19",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-saturday-december-19-sunday-december-20-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Friday, December 18, 2026",
+   "date": "2026-12-18",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-friday-december-18-2026"
+  },
+  {
+   "title": "Now Open: My School DC Lottery Applications",
+   "date": "2026-12-18",
+   "source": "https://beta.dc.gov/news/now-open-my-school-dc-lottery-applications"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Thursday, December 17, 2026",
+   "date": "2026-12-17",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-thursday-december-17-2026"
+  },
+  {
+   "title": "Mayor Bowser Announces New Sprouts Coming to Jenkins Row, Five-Year Lease Extension of Giant Food in Ward 8",
+   "date": "2026-12-16",
+   "source": "https://beta.dc.gov/news/mayor-bowser-announces-new-sprouts-coming-jenkins-row-five-year-lease-extension-giant-food"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Wednesday, December 16, 2026",
+   "date": "2026-12-16",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-wednesday-december-16-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Tuesday, December 15, 2026",
+   "date": "2026-12-15",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-tuesday-december-15-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Monday, December 14, 2026",
+   "date": "2026-12-14",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-monday-december-14-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Saturday, December 12 – Sunday, December 13, 2026",
+   "date": "2026-12-12",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-saturday-december-12-sunday-december-13-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Friday, December 11, 2026",
+   "date": "2026-12-11",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-friday-december-11-2026"
+  },
+  {
+   "title": "DC, Maryland, and Virginia Announce Agreement to Hold Dangerous Drivers Accountable Across State Lines",
+   "date": "",
+   "source": "https://beta.dc.gov/news/dc-maryland-and-virginia-announce-agreement-hold-dangerous-drivers-accountable-across-state"
+  },
+  {
+   "title": "Mayor Bowser Breaks Ground on Fairlawn Senior Wellness Center in Ward 8",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-breaks-ground-fairlawn-senior-wellness-center-ward-8"
+  },
+  {
+   "title": "Mayor Bowser Delivers Farewell Address, Reflects on Three Terms as Mayor: The State of the District Is Strong",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-delivers-farewell-address-reflects-three-terms-mayor-state-district-strong"
+  },
+  {
+   "title": "Mayor Bowser Activates First Cold Alert of the Season",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-activates-first-cold-alert-season"
+  },
+  {
+   "title": "Mayor Bowser and Children’s National Hospital Announce Land Deal for New Hospital",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-and-childrens-national-hospital-announce-land-deal-new-hospital"
+  },
+  {
+   "title": "Mayor Bowser Awards $4.2 Million to Vitality and Growth Funds Recipients, Advances Efforts to Attract Businesses to DC",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-awards-42-million-vitality-and-growth-funds-recipients-advances-efforts-attract"
+  },
+  {
+   "title": "Mayor Bowser Breaks Ground on Modernization of Jelleff Recreation Center in Ward 2",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-breaks-ground-modernization-jelleff-recreation-center-ward-2"
+  },
+  {
+   "title": "Mayor Bowser Breaks Ground on New MPD Seventh District Headquarters in Ward 8",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-breaks-ground-new-mpd-seventh-district-headquarters-ward-8"
+  },
+  {
+   "title": "Mayor Bowser Marks Start of Hypothermia Season, Urges Residents to Call the Shelter Hotline to Connect Neighbors in Need with Free, Accessible Transportation to Shelter",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-marks-start-hypothermia-season-urges-residents-call-shelter-hotline-connect"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Wednesday, November 11, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-wednesday-november-11-2026"
+  },
+  {
+   "title": "Modified District Government Services for Thanksgiving",
+   "date": "",
+   "source": "https://beta.dc.gov/news/modified-district-government-services-thanksgiving-3"
+  },
+  {
+   "title": "Modified District Government Services for Veterans Day",
+   "date": "",
+   "source": "https://beta.dc.gov/news/modified-district-government-services-veterans-day-2"
+  },
+  {
+   "title": "Rise Up, DC!",
+   "date": "",
+   "source": "https://beta.dc.gov/news/rise-dc"
+  },
+  {
+   "title": "Thank You, DC: Standing with Logan Circle",
+   "date": "",
+   "source": "https://beta.dc.gov/news/thank-you-dc-standing-logan-circle"
+  },
+  {
+   "title": "Are You Ready for EdFEST?",
+   "date": "",
+   "source": "https://beta.dc.gov/news/are-you-ready-edfest"
+  },
+  {
+   "title": "Mayor Bowser, Children’s National, US Department of State to Celebrate Agreement to Keep Children’s National Hospital in Washington, DC at the Walter Reed Campus",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-childrens-national-us-department-state-celebrate-agreement-keep-childrens"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Friday, December 4, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-friday-december-4-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Monday, December 7, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-monday-december-7-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Saturday, December 5 – Sunday, December 6, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-saturday-december-5-sunday-december-6-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Thursday, December 10, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-thursday-december-10-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Thursday, December 3, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-thursday-december-3-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Tuesday, December 8, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-tuesday-december-8-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Wednesday, December 2, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-wednesday-december-2-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Wednesday, December 9, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-wednesday-december-9-2026"
+  },
+  {
+   "title": "Thank You, DC",
+   "date": "",
+   "source": "https://beta.dc.gov/news/thank-you-dc-1"
+  },
+  {
+   "title": "Happy Thanksgiving, DC",
+   "date": "",
+   "source": "https://beta.dc.gov/news/happy-thanksgiving-dc-2"
+  },
+  {
+   "title": "Mayor Bowser to Break Ground on MPD Seventh District Headquarters",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-break-ground-mpd-seventh-district-headquarters"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Friday, November 20, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-friday-november-20-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Monday, November 23, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-monday-november-23-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Monday, November 30, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-monday-november-30-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Thursday, November 19, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-thursday-november-19-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Tuesday, December 1, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-tuesday-december-1-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Tuesday, November 17, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-tuesday-november-17-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Tuesday, November 24, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-tuesday-november-24-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Wednesday, November 18, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-wednesday-november-18-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Wednesday, November 25, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-wednesday-november-25-2026"
+  },
+  {
+   "title": "Mayor Bowser to Award More Than $4 Million to Drive Growth Agenda",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-award-more-4-million-drive-growth-agenda"
+  },
+  {
+   "title": "Mayor Bowser to Break Ground on Jelleff Recreation Center Modernization in Ward 2",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-break-ground-jelleff-recreation-center-modernization-ward-2"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Friday, November 13, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-friday-november-13-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Friday, November 6, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-friday-november-6-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Monday, November 16, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-monday-november-16-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Monday, November 9, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-monday-november-9-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar Saturday, November 14 – Sunday, November 15, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-saturday-november-14-sunday-november-15-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Saturday, November 7 – Sunday, November 8, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-saturday-november-7-sunday-november-8-2026"
+  },
+  {
+   "title": "Mayor Bowser Public Calendar for Thursday, November 12, 2026",
+   "date": "",
+   "source": "https://beta.dc.gov/news/mayor-bowser-public-calendar-thursday-november-12-2026"
+  }
+ ]
+}
