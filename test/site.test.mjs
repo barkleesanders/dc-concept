@@ -13,6 +13,21 @@ const pages = readdirSync("dist", { recursive: true }).filter((f) => f.endsWith(
 test("emergency wording wins over any service rule", () => {
   for (const t of ["there is a fire by the pothole", "smell of gas in my apartment", "someone has a gun", "downed power line on the sidewalk", "a man with a knife", "hay un incendio"]) assert.equal(route(t).kind, "emergency", t);
 });
+test("emergency check catches common word forms, not just exact words", () => {
+  for (const t of [
+    "someone was stabbed next to the pothole", "a man was shot on the sidewalk", "he overdosed on the sidewalk",
+    "I heard gunshots near the tree", "she stopped breathing in the apartment", "someone is breaking in to my apartment",
+    "there was a stabbing at the bus stop", "two guys with guns by the curb", "knives left on the sidewalk",
+    "a person overdosing near the trash", "my neighbor cannot breathe", "I can't breathe", "I can\u2019t breathe",
+    "someone broke in last night", "she was assaulted by the streetlight", "a man collapsed on the sidewalk",
+  ]) assert.equal(route(t).kind, "emergency", t);
+});
+test("everyday phrases are not mistaken for emergencies", () => {
+  for (const t of [
+    "the fire hydrant is leaking", "need a flu shot clinic", "screenshot of the pothole", "booster shots at the clinic",
+    "the curb broke in half", "Big pothole outside", "streetlight is out",
+  ]) assert.notEqual(route(t).kind, "emergency", t);
+});
 test("routes plain reports and asks when unsure", () => {
   assert.equal(route("Big pothole outside").rule.id, "pothole");
   assert.notEqual(route("the fire hydrant is leaking").kind, "emergency");
