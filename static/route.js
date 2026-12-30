@@ -1,5 +1,24 @@
 // Pure routing for the one-box demo: emergency first, then keyword rules. No model, no network.
-export const EMERGENCY = /\b(911|fire(?!\s*hydrant)|flames|knife|injured|chest pain|choking|drowning|incendio|fuego|gun|shooting|shots|stab|weapon|bleeding|unconscious|not breathing|overdose|heart attack|gas leak|smell(s|ing)? (of )?gas|downed (power )?line|break[- ]?in|assault|suicid\w*|in danger)\b/i;
+// Each entry is one alternative, wrapped in word boundaries below. Word forms are listed out
+// (stabbed, overdosing, broke in) because a bare stem like "stab" never matches "stabbed".
+const A = "['\u2019]?"; // optional straight or curly apostrophe, as in can't / can\u2019t
+const VACCINE = "(?<!\\b(?:flu|booster|vaccine|covid|tetanus|allergy|b12)\\s)";
+const EMERGENCY_TERMS = [
+  "911", "fires?(?!\\s*hydrant)", "on fire", "flames?", "incendio", "fuego",
+  "guns?", "shotguns?", "gunshots?", "gunfire", "gunman", "shooting", "shooter", "shootout", VACCINE + "shots",
+  "(?:was|were|been|got|gets|get|getting|being)\\s+shot", "shot\\s+(?:at|dead|him|her|them|me|us|someone|somebody|my)",
+  "knife", "knives", "stab(?:s|bed|bing)?", "weapons?",
+  "injured", "bleeding", "unconscious", "collaps(?:e|ed|es|ing)",
+  "chest pain", "heart attack", "chok(?:e|ed|es|ing)", "drown(?:s|ed|ing)?",
+  "overdos(?:e|ed|es|ing)",
+  "(?:not|stopped|isn" + A + "t|wasn" + A + "t|aren" + A + "t|no longer|trouble|difficulty)\\s+breathing",
+  "(?:can" + A + "t|cannot|can not|couldn" + A + "t|unable to|struggling to)\\s+breathe?",
+  "gas leak", "smell(?:s|ing)?\\s+(?:of\\s+)?gas", "downed\\s+(?:power\\s+)?lines?",
+  "break[- ]?ins?", "breaking[- ]?in", "broke[- ]?in(?!\\s*(?:half|two|pieces))", "break(?:s|ing)?\\s+into", "broke(?:n)?\\s+into(?!\\s*(?:pieces|bits))",
+  "burglar(?:y|s|ized)?", "intruders?",
+  "assault(?:s|ed|ing)?", "suicid\\w*", "in danger",
+];
+export const EMERGENCY = new RegExp(`\\b(?:${EMERGENCY_TERMS.join("|")})\\b`, "i");
 export const RULES = [
   { id: "pothole", name: "Pothole repair", to: "District Department of Transportation", words: ["pothole", "potholes", "road damage", "crater", "asphalt"] },
   { id: "streetlight", name: "Streetlight repair", to: "District Department of Transportation", words: ["streetlight", "street light", "lamp post", "light is out", "light out"] },
