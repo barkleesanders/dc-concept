@@ -3,6 +3,12 @@
   "main": "src/worker.js",
   "compatibility_date": "2026-12-01",
   "assets": { "directory": "./dist", "binding": "ASSETS", "run_worker_first": true, "not_found_handling": "404-page", "html_handling": "drop-trailing-slash" },
-  "build": { "command": "node build.mjs" },
-  "observability": { "enabled": true }
+  "build": { "command": "node scripts/check-observability.mjs && node build.mjs" },
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "logs": { "enabled": true, "head_sampling_rate": 1, "invocation_logs": false },
+    "traces": { "enabled": false },
+    "issues": { "enabled": true }
+  }
 }
